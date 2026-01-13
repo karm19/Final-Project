@@ -1,0 +1,256 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top left, #0a0f24, #000);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+/* --- GLOBAL --- */
+* { box-sizing: border-box; }
+html, body { width: 100%; overflow-x: hidden; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top left, #0a0f24, #000);
+  color: white;
+}
+
+/* --- HEADER / NAV --- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+.logo span { color: #ff4655; }
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: nowrap;         /* ✅ do NOT wrap into hidden area */
+  overflow-x: auto;          /* ✅ if small screen, scroll instead of cutting */
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 2px;
+}
+.nav::-webkit-scrollbar { height: 6px; }
+.nav::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 99px; }
+
+.nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav a:hover { color: #fff; }
+.nav a.active {
+  color: #fff;
+  border-bottom-color: #21d4ff;
+}
+
+@media (max-width: 700px) {
+  .nav-container { padding: 12px 14px; }
+  .nav { gap: 14px; }
+}
+
+/* IMPORTANT: nav must be allowed to shrink */
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+
+  flex: 1 1 auto;
+  min-width: 0;              /* ✅ stops cut-off */
+  flex-wrap: wrap;           /* ✅ wraps instead of clipping */
+}
+
+.nav-links a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 0.95rem;
+  white-space: nowrap;       /* ✅ keeps "AI Assistant" together */
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar { padding: 0.9rem 1.2rem; }
+  .nav-links { gap: 14px; }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 6rem;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  opacity: 0.7;
+  margin-bottom: 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.btn-red { background: #ff4655; color: #fff; }
+.btn-dark { background: #222; color: #fff; }
+.btn-blue { background: #3b82f6; color: #fff; }
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* MINIMAP */
+.hero-map {
+  position: relative;
+}
+
+.map-img {
+  width: 380px;
+  filter: drop-shadow(0 0 20px #11dfff);
+  animation: glow 3s infinite alternate ease-in-out;
+}
+
+/* FLOATING AGENTS */
+.agent-float {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  position: absolute;
+  border: 3px solid #fff;
+  box-shadow: 0 0 12px rgba(255,255,255,0.6);
+  animation: float 4s infinite ease-in-out;
+}
+
+.a1 { top: 40px; left: 60px; animation-delay: 0.2s; }
+.a2 { top: 90px; right: 40px; animation-delay: 0.6s; }
+.a3 { bottom: 100px; left: 30px; animation-delay: 0.4s; }
+.a4 { bottom: 80px; right: 20px; animation-delay: 0.8s; }
+
+/* ANIMATIONS */
+@keyframes glow {
+  0% { filter: drop-shadow(0 0 10px #11dfff); }
+  100% { filter: drop-shadow(0 0 30px #11ffd5); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+/* Header layout fix */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 28px;
+}
+
+/* Make nav flexible and prevent cut-off */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;            /* ✅ allows wrap instead of cutting off */
+  justify-content: flex-end;
+}
+
+.nav a {
+  white-space: nowrap;        /* ✅ keep words together */
+  font-size: 15px;
+}
+
+/* If screen gets smaller, tighten spacing */
+@media (max-width: 900px) {
+  .nav-container {
+    padding: 14px 18px;
+  }
+  .nav {
+    gap: 14px;
+  }
+}
+
+/* On very small screens, stack menu */
+@media (max-width: 600px) {
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden; /* ✅ prevents right-side cut/horizontal scroll */
+}
+

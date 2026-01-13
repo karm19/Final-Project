@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="style.css">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>KarmPlant – Strategy Editor</title>
+  <link rel="stylesheet" href="strategy.css" />
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<script>
+  (function () {
+    const path = location.pathname.split("/").pop() || "index.html";
+    document.querySelectorAll(".nav a").forEach(a => a.classList.remove("active"));
+
+    const map = {
+      "index.html": "#nav-home",
+      "strategy.html": "#nav-strategy",
+      "lineups.html": "#nav-lineups",
+      "ai.html": "#nav-ai"
+    };
+
+    const el = document.querySelector(map[path]);
+    if (el) el.classList.add("active");
+  })();
+</script>
+
+
+<body>
+<header class="site-header">
+  <div class="nav-container">
+    <div class="logo">KARM<span>PLANT</span></div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+<a href="strategy.html" class="active">Strategy</a>
+<a href="lineups.html">Lineups</a>
+<a href="ai.html">AI Assistant</a>
+
+    </nav>
+  </div>
+</header>
+
+
+
+
+
+
+<main class="page">
+  <!-- LEFT PANEL -->
+  <aside class="left-panel">
+    <section class="panel">
+      <h2 class="panel-title">Map & Side</h2>
+      <label class="field-label">Map</label>
+      <select id="mapSelect" class="input-select">
+        <option>Ascent</option>
+        <option>Bind</option>
+        <option>Haven</option>
+        <option>Icebox</option>
+        <option>Split</option>
+        <option>Lotus</option>
+        <option>Sunset</option>
+        <option>Pearl</option>
+        <option>Fracture</option>
+      </select>
+
+      <label class="field-label">Side</label>
+      <div class="side-toggle">
+        <button type="button" class="side-btn active" data-side="Attack">Attack</button>
+        <button type="button" class="side-btn" data-side="Defense">Defense</button>
+      </div>
+    </section>
+
+    <section class="panel">
+  <h2 class="panel-title">Sequence</h2>
+  <p class="panel-sub">Plan up to 10 steps for a strat.</p>
+  <div id="sequenceSteps" class="sequence-grid">
+    <!-- filled by JS -->
+  </div>
+</section>
+
+<section class="panel">
+  <h2 class="panel-title">Delete</h2>
+  <p class="panel-sub">Quickly clear placed agents.</p>
+  <div class="delete-group">
+    <button id="clearAllBtn" class="btn-delete-main">Everything</button>
+    <button id="clearStepBtn" class="btn-delete-step">Sequence Step 1</button>
+  </div>
+</section>
+
+
+    <section class="panel">
+      <h2 class="panel-title">Tips</h2>
+      <p class="panel-sub">
+        1. Select a map, side and sequence step.<br>
+        2. Choose an agent below.<br>
+        3. Click on the map to place them.<br>
+        Right-click a piece to delete it.
+      </p>
+    </section>
+  </aside>
+
+  <!-- CENTER: MAP -->
+  <section class="main-panel">
+    <section class="panel map-panel">
+      <header class="map-header">
+        <div>
+          <h2 id="mapTitle" class="panel-title">Ascent – Step 1</h2>
+          <p id="mapSubtitle" class="panel-sub">
+            Click to place agents. Use sequences for step-by-step executions.
+          </p>
+        </div>
+      </header>
+
+      <div class="map-wrapper">
+        <div id="mapSurface" class="map-surface">
+          <!-- minimap bg via CSS/JS -->
+          <div id="mapTokens" class="map-tokens"></div>
+        </div>
+      </div>
+    </section>
+  </section>
+</main>
+
+<!-- BOTTOM AGENT BAR -->
+<footer class="agent-bar">
+  <div class="agent-bar-inner">
+    <div class="team-toggle">
+      <span>Team:</span>
+      <button type="button" class="team-btn active" data-team="ally">Ally</button>
+      <button type="button" class="team-btn" data-team="enemy">Enemy</button>
+    </div>
+
+    <!-- NEW: abilities strip -->
+    <div class="ability-strip">
+      <span class="ability-label">Abilities:</span>
+      <div id="abilityList" class="ability-list"></div>
+    </div>
+
+    <div id="agentScroller" class="agent-scroller">
+      <!-- agents injected by JS -->
+    </div>
+  </div>
+</footer>
+
+
+<script src="strategy.js"></script>
+</body>
+</html>

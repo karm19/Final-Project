@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KarmPlant — AI Assistant</title>
+
+  <!-- IMPORTANT: this page uses ai.css only -->
+  <link rel="stylesheet" href="ai.css" />
+
+  <!-- optional font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- TOP NAV -->
+  <header class="site-header">
+    <div class="nav-container">
+      <div class="logo">KARM<span>PLANT</span></div>
+
+      <nav class="nav">
+        <a id="nav-home" href="index.html">Home</a>
+        <a id="nav-strategy" href="strategy.html">Strategy</a>
+        <a id="nav-lineups" href="lineups.html">Lineups</a>
+        <a id="nav-ai" href="ai.html">AI Assistant</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <main class="ai-page">
+    <div class="ai-layout">
+
+      <!-- LEFT: FILTERS -->
+      <section class="card filters-card">
+        <h3>Filters</h3>
+
+        <div class="field">
+          <span>Map</span>
+          <select id="filterMap">
+            <option value="Any">Any</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span>Side</span>
+          <select id="filterSide">
+            <option value="Any">Any</option>
+            <option value="Attack">Attack</option>
+            <option value="Defense">Defense</option>
+            <option value="Post-Plant">Post-Plant</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span>Agent</span>
+          <select id="filterAgent">
+            <option value="Any">Any</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span>Ability</span>
+          <select id="filterAbility">
+            <option value="Any">Any</option>
+          </select>
+        </div>
+
+        <p class="hint">
+          Tip: Pick filters first, then ask. We’ll match your <code>lineups.json</code>.
+        </p>
+      </section>
+
+      <!-- RIGHT: AI + RESULTS -->
+      <section class="card ai-card">
+        <div class="ai-head">
+          <h2>AI Lineup Assistant</h2>
+          <p>Ask in normal language. We’ll search your lineup database using your filters.</p>
+        </div>
+
+        <div class="ai-input-row">
+          <textarea id="aiPrompt" placeholder="e.g. 'Sova post-plant lineups for Ascent B site'"></textarea>
+          <button id="askAiBtn">Ask AI</button>
+        </div>
+
+        <div class="card card-inner ai-output">
+          <div class="label">AI Output</div>
+          <!-- ✅ IMPORTANT: match JS id -->
+          <div id="aiOutputText" class="output-text">AI answers will appear here.</div>
+        </div>
+
+        <div class="results-head">
+          <h3>Suggested Lineups</h3>
+          <div id="resultsCount">0 results</div>
+        </div>
+
+        <div id="resultsList" class="results-list"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Run active-nav after HTML exists -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const path = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+      document.querySelectorAll(".nav a").forEach(a => a.classList.remove("active"));
+
+      const map = {
+        "index.html": "nav-home",
+        "strategy.html": "nav-strategy",
+        "lineups.html": "nav-lineups",
+        "ai.html": "nav-ai"
+      };
+
+      const id = map[path] || "nav-home";
+      const el = document.getElementById(id);
+      if (el) el.classList.add("active");
+    });
+  </script>
+
+  <script src="ai.js"></script>
+</body>
+</html>

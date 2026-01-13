@@ -1,0 +1,493 @@
+/* BASIC RESET */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #020617;
+  color: #e5e7eb;
+  overflow-x: hidden;  /* keep horizontal locked */
+  overflow-y: auto;    /* allow vertical scroll */
+}
+
+
+/* TOP BAR */
+.topbar {
+  background: #020617;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  padding: 0.7rem 1.6rem;
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.logo span {
+  color: #ff4655;
+}
+
+.nav-links a {
+  margin-left: 1.2rem;
+  text-decoration: none;
+  font-size: 0.85rem;
+  color: #cbd5f5;
+  padding-bottom: 0.18rem;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  border-bottom-color: #ff4655;
+}
+
+/* LAYOUT */
+.page {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 1.2rem;
+  padding: 1rem 1.6rem 6rem;   /* extra space above fixed agent bar */
+  min-height: calc(100vh - 56px); /* can grow taller */
+}
+
+
+.panel {
+  background: #020617;
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.95);
+  padding: 0.9rem 1rem;
+}
+
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.main-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.panel-sub {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+/* INPUTS */
+.field-label {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 0.4rem;
+  margin-bottom: 0.15rem;
+  display: block;
+}
+
+.input-select {
+  width: 100%;
+  border-radius: 0.6rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.8rem;
+  padding: 0.35rem 0.6rem;
+}
+
+.input-select:focus {
+  outline: none;
+  border-color: #22d3ee;
+}
+
+/* SIDE & TEAM TOGGLES */
+.side-toggle,
+.team-toggle {
+  display: inline-flex;
+  gap: 0.35rem;
+  margin-top: 0.2rem;
+}
+
+.side-btn,
+.team-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.7rem;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.side-btn:hover,
+.team-btn:hover {
+  border-color: #22d3ee;
+  transform: translateY(-1px);
+}
+
+.side-btn.active,
+.team-btn.active {
+  background: #22d3ee;
+  color: #020617;
+  border-color: #22d3ee;
+}
+
+/* SEQUENCE */
+.sequence-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+
+.sequence-step {
+  border-radius: 0.6rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  font-size: 0.78rem;
+  padding: 0.25rem 0;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.sequence-step.active {
+  background: #38bdf8;
+  border-color: #38bdf8;
+  color: #020617;
+}
+
+
+.btn-ghost:hover {
+  border-color: #22d3ee;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.btn-danger {
+  border-color: #f97373;
+  color: #fecaca;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+  border-color: #fecaca;
+}
+
+/* MAP PANEL */
+.map-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.map-header {
+  margin-bottom: 0.6rem;
+}
+
+.map-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-surface {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 1/1;
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #020617;
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.15);
+  cursor: crosshair;
+}
+
+.map-tokens {
+  position: absolute;
+  inset: 0;
+}
+
+/* TOKENS */
+.agent-token {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 2px solid #22c55e; /* ally default */
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.8);
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.12s, border-color 0.12s;
+}
+
+.agent-token img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.agent-token.enemy {
+  border-color: #f97373;
+  box-shadow: 0 0 10px rgba(248, 113, 113, 0.85);
+}
+
+.agent-token:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+/* BOTTOM AGENT BAR */
+.agent-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.4rem 1.6rem 0.6rem;
+  background: rgba(2, 6, 23, 0.96);
+  border-top: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.agent-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.team-toggle span {
+  font-size: 0.78rem;
+  margin-right: 0.4rem;
+  color: #9ca3af;
+}
+
+.agent-scroller {
+  flex: 1;
+  overflow-x: auto;
+  display: flex;
+  gap: 0.45rem;
+  padding-bottom: 0.2rem;
+}
+
+.agent-chip {
+  min-width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  border: 2px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.12s, transform 0.08s, box-shadow 0.12s;
+}
+
+.agent-chip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.agent-chip.active {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
+  transform: translateY(-2px);
+}
+
+/* SCROLLBAR cosmetic */
+.agent-scroller::-webkit-scrollbar {
+  height: 6px;
+}
+.agent-scroller::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 999px;
+}
+
+/* Delete panel */
+.delete-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.btn-delete-main,
+.btn-delete-step {
+  width: 100%;
+  border-radius: 0.7rem;
+  font-size: 0.8rem;
+  padding: 0.45rem 0.5rem;
+  cursor: pointer;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  color: #e5e7eb;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s;
+}
+
+/* big blue-ish button for Everything */
+.btn-delete-main {
+  background: #0f172a;
+}
+
+/* red border for step button */
+.btn-delete-step {
+  border-color: #f97373;
+  color: #fecaca;
+}
+
+.btn-delete-main:hover,
+.btn-delete-step:hover {
+  transform: translateY(-1px);
+}
+
+/* highlight on hover */
+.btn-delete-main:hover {
+  border-color: #22d3ee;
+  background: #0b1220;
+}
+
+.btn-delete-step:hover {
+  background: #b91c1c;
+  border-color: #fecaca;
+}
+/* Ability strip */
+.ability-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0.8rem;
+}
+
+.ability-label {
+  font-size: 0.78rem;
+  color: #9ca3af;
+  white-space: nowrap;
+}
+
+.ability-list {
+  display: flex;
+  gap: 0.3rem;
+}
+
+/* Ability strip */
+.ability-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0.8rem;
+}
+
+.ability-label {
+  font-size: 0.78rem;
+  color: #9ca3af;
+  white-space: nowrap;
+}
+
+.ability-list {
+  display: flex;
+  gap: 0.3rem;
+}
+
+/* icon buttons */
+.ability-icon-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s;
+}
+
+.ability-icon-btn img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.ability-icon-btn:hover {
+  border-color: #22d3ee;
+  transform: translateY(-1px);
+}
+
+.ability-icon-btn.active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+
+/* OPTIONAL: color tokens slightly based on ability type */
+.agent-token.ability-smoke {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
+}
+
+.agent-token.ability-molly,
+.agent-token.ability-grenade,
+.agent-token.ability-mosh {
+  border-color: #fb923c;
+  box-shadow: 0 0 10px rgba(251, 146, 60, 0.9);
+}
+
+.agent-token.ability-recon,
+.agent-token.ability-knife,
+.agent-token.ability-cam {
+  border-color: #22c55e;
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.9);
+}
+
+.agent-token.ability-flash,
+.agent-token.ability-leer {
+  border-color: #eab308;
+  box-shadow: 0 0 10px rgba(234, 179, 8, 0.9);
+}
+
+.agent-token.ability-ultimate,
+.agent-token.ability-gun,
+.agent-token.ability-shield {
+  border-color: #a855f7;
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.9);
+}
+
+.nav a.active {
+  color: #22d3ee;
+}
+
+.nav a.active::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #22d3ee;
+  margin-top: 6px;
+  border-radius: 2px;
+}

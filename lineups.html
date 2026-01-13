@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+
+<head>
+  <meta charset="UTF-8" />
+  <title>KarmPlant – Lineups</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="lineups.css">
+
+
+</head>
+<script>
+  (function () {
+    const path = location.pathname.split("/").pop() || "index.html";
+    document.querySelectorAll(".nav a").forEach(a => a.classList.remove("active"));
+
+    const map = {
+      "index.html": "#nav-home",
+      "strategy.html": "#nav-strategy",
+      "lineups.html": "#nav-lineups",
+      "ai.html": "#nav-ai"
+    };
+
+    const el = document.querySelector(map[path]);
+    if (el) el.classList.add("active");
+  })();
+</script>
+
+
+<body>
+<header class="site-header">
+  <div class="nav-container">
+    <div class="logo">KARM<span>PLANT</span></div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+<a href="strategy.html">Strategy</a>
+<a href="lineups.html" class="active">Lineups</a>
+<a href="ai.html">AI Assistant</a>
+
+
+    </nav>
+  </div>
+</header>
+
+
+
+
+<main class="page">
+  <!-- LEFT COLUMN -->
+  <aside class="left-pane">
+    <section class="panel">
+      <h2 class="panel-title">Map</h2>
+      <select id="mapSelect" class="input-select"></select>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">Agent</h2>
+      <div id="agentList" class="agent-list"></div>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">Lineups</h2>
+      <p class="panel-sub">Choose a lineup to highlight it on the map.</p>
+      <div id="lineupList" class="lineup-list"></div>
+    </section>
+  </aside>
+
+  <!-- RIGHT COLUMN -->
+  <section class="map-pane">
+    <section class="panel map-panel">
+      <header class="map-header">
+        <h2 id="mapTitle" class="panel-title">Map</h2>
+        <p id="mapMeta" class="panel-sub">Select a map and agent.</p>
+      </header>
+
+      <div class="minimap">
+        <div id="mapImage" class="minimap-image">
+          <div id="mapMarkers" class="map-markers"></div>
+        </div>
+      </div>
+    </section>
+  </section>
+</main>
+
+<script src="lineups.js"></script>
+</body>
+</html>

@@ -1,0 +1,6050 @@
+[
+  {
+    "id": 1,
+    "map": "Ascent",
+    "agent": "Brimstone",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Brimstone Attack A Molly lineup",
+    "description": "Example Molly lineup for Brimstone on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.6,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 2,
+    "map": "Ascent",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Brimstone Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 3,
+    "map": "Ascent",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Viper Attack A Wall lineup",
+    "description": "Example Wall lineup for Viper on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.43,
+      "y": 0.3
+    }
+  },
+  {
+    "id": 4,
+    "map": "Ascent",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Viper Defense B Wall lineup",
+    "description": "Example Wall lineup for Viper on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.56
+    }
+  },
+  {
+    "id": 5,
+    "map": "Ascent",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Omen Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.6,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 6,
+    "map": "Ascent",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Omen Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.55
+    }
+  },
+  {
+    "id": 7,
+    "map": "Ascent",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Astra Attack A Pull lineup",
+    "description": "Example Pull lineup for Astra on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.65
+    }
+  },
+  {
+    "id": 8,
+    "map": "Ascent",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Astra Defense B Pull lineup",
+    "description": "Example Pull lineup for Astra on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 9,
+    "map": "Ascent",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Harbor Attack A Wall lineup",
+    "description": "Example Wall lineup for Harbor on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 10,
+    "map": "Ascent",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Harbor Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.24,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 11,
+    "map": "Ascent",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Clove Attack A Molly lineup",
+    "description": "Example Molly lineup for Clove on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.27,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 12,
+    "map": "Ascent",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Clove Defense B Molly lineup",
+    "description": "Example Molly lineup for Clove on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 13,
+    "map": "Ascent",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Sova Attack A Shock lineup",
+    "description": "Example Shock lineup for Sova on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.44
+    }
+  },
+  {
+    "id": 14,
+    "map": "Ascent",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Sova Defense B Recon lineup",
+    "description": "Example Recon lineup for Sova on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 15,
+    "map": "Ascent",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Skye Attack A Flash lineup",
+    "description": "Example Flash lineup for Skye on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.2
+    }
+  },
+  {
+    "id": 16,
+    "map": "Ascent",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Skye Defense B Flash lineup",
+    "description": "Example Flash lineup for Skye on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.27,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 17,
+    "map": "Ascent",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Fade Attack A Recon lineup",
+    "description": "Example Recon lineup for Fade on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 18,
+    "map": "Ascent",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Fade Defense B Recon lineup",
+    "description": "Example Recon lineup for Fade on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 19,
+    "map": "Ascent",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent KAY/O Attack A Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.44
+    }
+  },
+  {
+    "id": 20,
+    "map": "Ascent",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent KAY/O Defense B Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 21,
+    "map": "Ascent",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Breach Attack A Stun lineup",
+    "description": "Example Stun lineup for Breach on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 22,
+    "map": "Ascent",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Breach Defense B Flash lineup",
+    "description": "Example Flash lineup for Breach on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 23,
+    "map": "Ascent",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Gekko Attack A Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.33
+    }
+  },
+  {
+    "id": 24,
+    "map": "Ascent",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Gekko Defense B Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 25,
+    "map": "Ascent",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Jett Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.69,
+      "y": 0.35
+    }
+  },
+  {
+    "id": 26,
+    "map": "Ascent",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Jett Defense B Dash lineup",
+    "description": "Example Dash lineup for Jett on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 27,
+    "map": "Ascent",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Raze Attack A BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.68
+    }
+  },
+  {
+    "id": 28,
+    "map": "Ascent",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Raze Defense B Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.27
+    }
+  },
+  {
+    "id": 29,
+    "map": "Ascent",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Phoenix Attack A Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.76
+    }
+  },
+  {
+    "id": 30,
+    "map": "Ascent",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Phoenix Defense B Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.5,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 31,
+    "map": "Ascent",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 32,
+    "map": "Ascent",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 33,
+    "map": "Ascent",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Neon Attack A Wall lineup",
+    "description": "Example Wall lineup for Neon on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 34,
+    "map": "Ascent",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Neon Defense B Stun lineup",
+    "description": "Example Stun lineup for Neon on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.58
+    }
+  },
+  {
+    "id": 35,
+    "map": "Ascent",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Yoru Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.35
+    }
+  },
+  {
+    "id": 36,
+    "map": "Ascent",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Yoru Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 37,
+    "map": "Ascent",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.48
+    }
+  },
+  {
+    "id": 38,
+    "map": "Ascent",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Sage Defense B Slow lineup",
+    "description": "Example Slow lineup for Sage on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.64
+    }
+  },
+  {
+    "id": 39,
+    "map": "Ascent",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Killjoy Attack A Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 40,
+    "map": "Ascent",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 41,
+    "map": "Ascent",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Cypher Attack A Cam lineup",
+    "description": "Example Cam lineup for Cypher on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.8
+    }
+  },
+  {
+    "id": 42,
+    "map": "Ascent",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Cypher Defense B Trap lineup",
+    "description": "Example Trap lineup for Cypher on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 43,
+    "map": "Ascent",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Chamber Attack A Trap lineup",
+    "description": "Example Trap lineup for Chamber on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 44,
+    "map": "Ascent",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 45,
+    "map": "Ascent",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Deadlock Attack A Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 46,
+    "map": "Ascent",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Deadlock Defense B Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.56
+    }
+  },
+  {
+    "id": 47,
+    "map": "Ascent",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Ascent Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Ascent (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.8
+    }
+  },
+  {
+    "id": 48,
+    "map": "Ascent",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Ascent Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Ascent (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.47,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 49,
+    "map": "Bind",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Brimstone Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.22
+    }
+  },
+  {
+    "id": 50,
+    "map": "Bind",
+    "agent": "Brimstone",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Brimstone Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Brimstone on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 51,
+    "map": "Bind",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Viper Attack A Wall lineup",
+    "description": "Example Wall lineup for Viper on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.44,
+      "y": 0.71
+    }
+  },
+  {
+    "id": 52,
+    "map": "Bind",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Viper Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 53,
+    "map": "Bind",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Omen Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 54,
+    "map": "Bind",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Omen Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 55,
+    "map": "Bind",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Astra Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.7,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 56,
+    "map": "Bind",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Astra Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 57,
+    "map": "Bind",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Harbor Attack A Wall lineup",
+    "description": "Example Wall lineup for Harbor on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.74
+    }
+  },
+  {
+    "id": 58,
+    "map": "Bind",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Harbor Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.36,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 59,
+    "map": "Bind",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Clove Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 60,
+    "map": "Bind",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Clove Defense B Molly lineup",
+    "description": "Example Molly lineup for Clove on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 61,
+    "map": "Bind",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Sova Attack A Recon lineup",
+    "description": "Example Recon lineup for Sova on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.48
+    }
+  },
+  {
+    "id": 62,
+    "map": "Bind",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Sova Defense B Shock lineup",
+    "description": "Example Shock lineup for Sova on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.25,
+      "y": 0.46
+    }
+  },
+  {
+    "id": 63,
+    "map": "Bind",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Skye Attack A Dog lineup",
+    "description": "Example Dog lineup for Skye on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 64,
+    "map": "Bind",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Skye Defense B Dog lineup",
+    "description": "Example Dog lineup for Skye on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.72,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 65,
+    "map": "Bind",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Fade Attack A Recon lineup",
+    "description": "Example Recon lineup for Fade on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.47,
+      "y": 0.35
+    }
+  },
+  {
+    "id": 66,
+    "map": "Bind",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Fade Defense B Recon lineup",
+    "description": "Example Recon lineup for Fade on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 67,
+    "map": "Bind",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind KAY/O Attack A Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 68,
+    "map": "Bind",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 69,
+    "map": "Bind",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Breach Attack A Stun lineup",
+    "description": "Example Stun lineup for Breach on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.39,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 70,
+    "map": "Bind",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Breach Defense B Flash lineup",
+    "description": "Example Flash lineup for Breach on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.27
+    }
+  },
+  {
+    "id": 71,
+    "map": "Bind",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Gekko Attack A Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 72,
+    "map": "Bind",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 73,
+    "map": "Bind",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Jett Attack A Dash lineup",
+    "description": "Example Dash lineup for Jett on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 74,
+    "map": "Bind",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Jett Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 75,
+    "map": "Bind",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Raze Attack A BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 76,
+    "map": "Bind",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Raze Defense B BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.56
+    }
+  },
+  {
+    "id": 77,
+    "map": "Bind",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Phoenix Attack A Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 78,
+    "map": "Bind",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Phoenix Defense B Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.65
+    }
+  },
+  {
+    "id": 79,
+    "map": "Bind",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 80,
+    "map": "Bind",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 81,
+    "map": "Bind",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Neon Attack A Stun lineup",
+    "description": "Example Stun lineup for Neon on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 82,
+    "map": "Bind",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Neon Defense B Stun lineup",
+    "description": "Example Stun lineup for Neon on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.69,
+      "y": 0.68
+    }
+  },
+  {
+    "id": 83,
+    "map": "Bind",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Yoru Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.25,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 84,
+    "map": "Bind",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Yoru Defense B Flash lineup",
+    "description": "Example Flash lineup for Yoru on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 85,
+    "map": "Bind",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Sage Attack A Wall lineup",
+    "description": "Example Wall lineup for Sage on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.69,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 86,
+    "map": "Bind",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Sage Defense B Slow lineup",
+    "description": "Example Slow lineup for Sage on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.68
+    }
+  },
+  {
+    "id": 87,
+    "map": "Bind",
+    "agent": "Killjoy",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Killjoy Attack A Trap lineup",
+    "description": "Example Trap lineup for Killjoy on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 88,
+    "map": "Bind",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.7,
+      "y": 0.3
+    }
+  },
+  {
+    "id": 89,
+    "map": "Bind",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Cypher Attack A Trap lineup",
+    "description": "Example Trap lineup for Cypher on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 90,
+    "map": "Bind",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Cypher Defense B Trap lineup",
+    "description": "Example Trap lineup for Cypher on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.69,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 91,
+    "map": "Bind",
+    "agent": "Chamber",
+    "ability": "Gun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Chamber Attack A Gun lineup",
+    "description": "Example Gun lineup for Chamber on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.43,
+      "y": 0.22
+    }
+  },
+  {
+    "id": 92,
+    "map": "Bind",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 93,
+    "map": "Bind",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Deadlock Attack A Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 94,
+    "map": "Bind",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Deadlock Defense B Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 95,
+    "map": "Bind",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Attack",
+    "site": "A",
+    "title": "Bind Iso Attack A Shield lineup",
+    "description": "Example Shield lineup for Iso on Bind (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.27,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 96,
+    "map": "Bind",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Bind Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Bind (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.44
+    }
+  },
+  {
+    "id": 97,
+    "map": "Haven",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Brimstone Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.36,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 98,
+    "map": "Haven",
+    "agent": "Brimstone",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Brimstone Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Brimstone on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 99,
+    "map": "Haven",
+    "agent": "Viper",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Viper Attack A Molly lineup",
+    "description": "Example Molly lineup for Viper on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.71
+    }
+  },
+  {
+    "id": 100,
+    "map": "Haven",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Viper Defense B Wall lineup",
+    "description": "Example Wall lineup for Viper on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 101,
+    "map": "Haven",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Omen Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 102,
+    "map": "Haven",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Omen Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 103,
+    "map": "Haven",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Astra Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 104,
+    "map": "Haven",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Astra Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.71,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 105,
+    "map": "Haven",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Harbor Attack A Wall lineup",
+    "description": "Example Wall lineup for Harbor on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 106,
+    "map": "Haven",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Harbor Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 107,
+    "map": "Haven",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Clove Attack A Molly lineup",
+    "description": "Example Molly lineup for Clove on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.43,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 108,
+    "map": "Haven",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Clove Defense B Molly lineup",
+    "description": "Example Molly lineup for Clove on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.27
+    }
+  },
+  {
+    "id": 109,
+    "map": "Haven",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Sova Attack A Shock lineup",
+    "description": "Example Shock lineup for Sova on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 110,
+    "map": "Haven",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Sova Defense B Recon lineup",
+    "description": "Example Recon lineup for Sova on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 111,
+    "map": "Haven",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Skye Attack A Dog lineup",
+    "description": "Example Dog lineup for Skye on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.36
+    }
+  },
+  {
+    "id": 112,
+    "map": "Haven",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Skye Defense B Dog lineup",
+    "description": "Example Dog lineup for Skye on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.55
+    }
+  },
+  {
+    "id": 113,
+    "map": "Haven",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Fade Attack A Recon lineup",
+    "description": "Example Recon lineup for Fade on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 114,
+    "map": "Haven",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Fade Defense B Seize lineup",
+    "description": "Example Seize lineup for Fade on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 115,
+    "map": "Haven",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven KAY/O Attack A Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 116,
+    "map": "Haven",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 117,
+    "map": "Haven",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Breach Attack A Stun lineup",
+    "description": "Example Stun lineup for Breach on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 118,
+    "map": "Haven",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Breach Defense B Flash lineup",
+    "description": "Example Flash lineup for Breach on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 119,
+    "map": "Haven",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Gekko Attack A Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 120,
+    "map": "Haven",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.78
+    }
+  },
+  {
+    "id": 121,
+    "map": "Haven",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Jett Attack A Dash lineup",
+    "description": "Example Dash lineup for Jett on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 122,
+    "map": "Haven",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Jett Defense B Dash lineup",
+    "description": "Example Dash lineup for Jett on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.69,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 123,
+    "map": "Haven",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Raze Attack A Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.22,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 124,
+    "map": "Haven",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Raze Defense B BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 125,
+    "map": "Haven",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Phoenix Attack A Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.23
+    }
+  },
+  {
+    "id": 126,
+    "map": "Haven",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Phoenix Defense B Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.7
+    }
+  },
+  {
+    "id": 127,
+    "map": "Haven",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.47,
+      "y": 0.39
+    }
+  },
+  {
+    "id": 128,
+    "map": "Haven",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 129,
+    "map": "Haven",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Neon Attack A Wall lineup",
+    "description": "Example Wall lineup for Neon on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.71,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 130,
+    "map": "Haven",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Neon Defense B Stun lineup",
+    "description": "Example Stun lineup for Neon on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 131,
+    "map": "Haven",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Yoru Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 132,
+    "map": "Haven",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Yoru Defense B Flash lineup",
+    "description": "Example Flash lineup for Yoru on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 133,
+    "map": "Haven",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.2,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 134,
+    "map": "Haven",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Sage Defense B Slow lineup",
+    "description": "Example Slow lineup for Sage on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 135,
+    "map": "Haven",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Killjoy Attack A Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 136,
+    "map": "Haven",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.22,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 137,
+    "map": "Haven",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Cypher Attack A Trap lineup",
+    "description": "Example Trap lineup for Cypher on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.39,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 138,
+    "map": "Haven",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Cypher Defense B Cam lineup",
+    "description": "Example Cam lineup for Cypher on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.71
+    }
+  },
+  {
+    "id": 139,
+    "map": "Haven",
+    "agent": "Chamber",
+    "ability": "Gun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Chamber Attack A Gun lineup",
+    "description": "Example Gun lineup for Chamber on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.65
+    }
+  },
+  {
+    "id": 140,
+    "map": "Haven",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.2
+    }
+  },
+  {
+    "id": 141,
+    "map": "Haven",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Deadlock Attack A Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.61,
+      "y": 0.58
+    }
+  },
+  {
+    "id": 142,
+    "map": "Haven",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Deadlock Defense B Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.35
+    }
+  },
+  {
+    "id": 143,
+    "map": "Haven",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Haven Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Haven (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 144,
+    "map": "Haven",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Haven Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Haven (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.39,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 145,
+    "map": "Icebox",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Brimstone Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 146,
+    "map": "Icebox",
+    "agent": "Brimstone",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Brimstone Defense B Molly lineup",
+    "description": "Example Molly lineup for Brimstone on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.43,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 147,
+    "map": "Icebox",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Viper Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 148,
+    "map": "Icebox",
+    "agent": "Viper",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Viper Defense B Molly lineup",
+    "description": "Example Molly lineup for Viper on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.25,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 149,
+    "map": "Icebox",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Omen Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.27,
+      "y": 0.2
+    }
+  },
+  {
+    "id": 150,
+    "map": "Icebox",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Omen Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.39,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 151,
+    "map": "Icebox",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Astra Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 152,
+    "map": "Icebox",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Astra Defense B Pull lineup",
+    "description": "Example Pull lineup for Astra on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 153,
+    "map": "Icebox",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Harbor Attack A Wall lineup",
+    "description": "Example Wall lineup for Harbor on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.65
+    }
+  },
+  {
+    "id": 154,
+    "map": "Icebox",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Harbor Defense B Wall lineup",
+    "description": "Example Wall lineup for Harbor on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.68
+    }
+  },
+  {
+    "id": 155,
+    "map": "Icebox",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Clove Attack A Molly lineup",
+    "description": "Example Molly lineup for Clove on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 156,
+    "map": "Icebox",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Clove Defense B Molly lineup",
+    "description": "Example Molly lineup for Clove on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.22,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 157,
+    "map": "Icebox",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Sova Attack A Recon lineup",
+    "description": "Example Recon lineup for Sova on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 158,
+    "map": "Icebox",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Sova Defense B Shock lineup",
+    "description": "Example Shock lineup for Sova on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.68
+    }
+  },
+  {
+    "id": 159,
+    "map": "Icebox",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Skye Attack A Flash lineup",
+    "description": "Example Flash lineup for Skye on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.6,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 160,
+    "map": "Icebox",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Skye Defense B Flash lineup",
+    "description": "Example Flash lineup for Skye on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 161,
+    "map": "Icebox",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Fade Attack A Seize lineup",
+    "description": "Example Seize lineup for Fade on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 162,
+    "map": "Icebox",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Fade Defense B Seize lineup",
+    "description": "Example Seize lineup for Fade on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 163,
+    "map": "Icebox",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox KAY/O Attack A Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.22
+    }
+  },
+  {
+    "id": 164,
+    "map": "Icebox",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.39,
+      "y": 0.68
+    }
+  },
+  {
+    "id": 165,
+    "map": "Icebox",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Breach Attack A Stun lineup",
+    "description": "Example Stun lineup for Breach on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 166,
+    "map": "Icebox",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Breach Defense B Stun lineup",
+    "description": "Example Stun lineup for Breach on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.47,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 167,
+    "map": "Icebox",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Gekko Attack A Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 168,
+    "map": "Icebox",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 169,
+    "map": "Icebox",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Jett Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.62,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 170,
+    "map": "Icebox",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Jett Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.25,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 171,
+    "map": "Icebox",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Raze Attack A BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 172,
+    "map": "Icebox",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Raze Defense B Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.6,
+      "y": 0.71
+    }
+  },
+  {
+    "id": 173,
+    "map": "Icebox",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Phoenix Attack A Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.61,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 174,
+    "map": "Icebox",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Phoenix Defense B Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 175,
+    "map": "Icebox",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.55,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 176,
+    "map": "Icebox",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 177,
+    "map": "Icebox",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Neon Attack A Wall lineup",
+    "description": "Example Wall lineup for Neon on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 178,
+    "map": "Icebox",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Neon Defense B Stun lineup",
+    "description": "Example Stun lineup for Neon on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.62,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 179,
+    "map": "Icebox",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Yoru Attack A Flash lineup",
+    "description": "Example Flash lineup for Yoru on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.66,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 180,
+    "map": "Icebox",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Yoru Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.76
+    }
+  },
+  {
+    "id": 181,
+    "map": "Icebox",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Sage Attack A Wall lineup",
+    "description": "Example Wall lineup for Sage on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 182,
+    "map": "Icebox",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Sage Defense B Wall lineup",
+    "description": "Example Wall lineup for Sage on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.23
+    }
+  },
+  {
+    "id": 183,
+    "map": "Icebox",
+    "agent": "Killjoy",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Killjoy Attack A Trap lineup",
+    "description": "Example Trap lineup for Killjoy on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 184,
+    "map": "Icebox",
+    "agent": "Killjoy",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Killjoy Defense B Trap lineup",
+    "description": "Example Trap lineup for Killjoy on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.62,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 185,
+    "map": "Icebox",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Cypher Attack A Trap lineup",
+    "description": "Example Trap lineup for Cypher on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.24,
+      "y": 0.8
+    }
+  },
+  {
+    "id": 186,
+    "map": "Icebox",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Cypher Defense B Trap lineup",
+    "description": "Example Trap lineup for Cypher on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.48
+    }
+  },
+  {
+    "id": 187,
+    "map": "Icebox",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Chamber Attack A Trap lineup",
+    "description": "Example Trap lineup for Chamber on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 188,
+    "map": "Icebox",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 189,
+    "map": "Icebox",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Deadlock Attack A Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.46
+    }
+  },
+  {
+    "id": 190,
+    "map": "Icebox",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Deadlock Defense B Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 191,
+    "map": "Icebox",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Icebox Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Icebox (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.44,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 192,
+    "map": "Icebox",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Icebox Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Icebox (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 193,
+    "map": "Split",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Brimstone Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 194,
+    "map": "Split",
+    "agent": "Brimstone",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Brimstone Defense B Molly lineup",
+    "description": "Example Molly lineup for Brimstone on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 195,
+    "map": "Split",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Viper Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 196,
+    "map": "Split",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Viper Defense B Wall lineup",
+    "description": "Example Wall lineup for Viper on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.33
+    }
+  },
+  {
+    "id": 197,
+    "map": "Split",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Omen Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.64
+    }
+  },
+  {
+    "id": 198,
+    "map": "Split",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Omen Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 199,
+    "map": "Split",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Astra Attack A Pull lineup",
+    "description": "Example Pull lineup for Astra on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.56,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 200,
+    "map": "Split",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Astra Defense B Pull lineup",
+    "description": "Example Pull lineup for Astra on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 201,
+    "map": "Split",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Harbor Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 202,
+    "map": "Split",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Harbor Defense B Wall lineup",
+    "description": "Example Wall lineup for Harbor on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 203,
+    "map": "Split",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Clove Attack A Molly lineup",
+    "description": "Example Molly lineup for Clove on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 204,
+    "map": "Split",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Clove Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.66,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 205,
+    "map": "Split",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Sova Attack A Shock lineup",
+    "description": "Example Shock lineup for Sova on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 206,
+    "map": "Split",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Sova Defense B Recon lineup",
+    "description": "Example Recon lineup for Sova on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.7
+    }
+  },
+  {
+    "id": 207,
+    "map": "Split",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Skye Attack A Flash lineup",
+    "description": "Example Flash lineup for Skye on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 208,
+    "map": "Split",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Skye Defense B Dog lineup",
+    "description": "Example Dog lineup for Skye on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 209,
+    "map": "Split",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Fade Attack A Recon lineup",
+    "description": "Example Recon lineup for Fade on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.58
+    }
+  },
+  {
+    "id": 210,
+    "map": "Split",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Fade Defense B Seize lineup",
+    "description": "Example Seize lineup for Fade on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.66
+    }
+  },
+  {
+    "id": 211,
+    "map": "Split",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split KAY/O Attack A Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 212,
+    "map": "Split",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 213,
+    "map": "Split",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Breach Attack A Flash lineup",
+    "description": "Example Flash lineup for Breach on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 214,
+    "map": "Split",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Breach Defense B Stun lineup",
+    "description": "Example Stun lineup for Breach on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.2,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 215,
+    "map": "Split",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Gekko Attack A Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 216,
+    "map": "Split",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 217,
+    "map": "Split",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Jett Attack A Dash lineup",
+    "description": "Example Dash lineup for Jett on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.76
+    }
+  },
+  {
+    "id": 218,
+    "map": "Split",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Jett Defense B Dash lineup",
+    "description": "Example Dash lineup for Jett on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.61,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 219,
+    "map": "Split",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Raze Attack A BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.64
+    }
+  },
+  {
+    "id": 220,
+    "map": "Split",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Raze Defense B Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 221,
+    "map": "Split",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Phoenix Attack A Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.39
+    }
+  },
+  {
+    "id": 222,
+    "map": "Split",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Phoenix Defense B Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 223,
+    "map": "Split",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 224,
+    "map": "Split",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.5,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 225,
+    "map": "Split",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Neon Attack A Stun lineup",
+    "description": "Example Stun lineup for Neon on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 226,
+    "map": "Split",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Neon Defense B Wall lineup",
+    "description": "Example Wall lineup for Neon on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.23
+    }
+  },
+  {
+    "id": 227,
+    "map": "Split",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Yoru Attack A Flash lineup",
+    "description": "Example Flash lineup for Yoru on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 228,
+    "map": "Split",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Yoru Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 229,
+    "map": "Split",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.2
+    }
+  },
+  {
+    "id": 230,
+    "map": "Split",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Sage Defense B Wall lineup",
+    "description": "Example Wall lineup for Sage on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 231,
+    "map": "Split",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Killjoy Attack A Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 232,
+    "map": "Split",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 233,
+    "map": "Split",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Cypher Attack A Cam lineup",
+    "description": "Example Cam lineup for Cypher on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 234,
+    "map": "Split",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Cypher Defense B Cam lineup",
+    "description": "Example Cam lineup for Cypher on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 235,
+    "map": "Split",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Chamber Attack A Trap lineup",
+    "description": "Example Trap lineup for Chamber on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.61,
+      "y": 0.66
+    }
+  },
+  {
+    "id": 236,
+    "map": "Split",
+    "agent": "Chamber",
+    "ability": "Gun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Chamber Defense B Gun lineup",
+    "description": "Example Gun lineup for Chamber on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 237,
+    "map": "Split",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Deadlock Attack A Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 238,
+    "map": "Split",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Deadlock Defense B Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 239,
+    "map": "Split",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Split Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Split (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 240,
+    "map": "Split",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Split Iso Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Split (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.7
+    }
+  },
+  {
+    "id": 241,
+    "map": "Lotus",
+    "agent": "Brimstone",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Brimstone Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Brimstone on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.66
+    }
+  },
+  {
+    "id": 242,
+    "map": "Lotus",
+    "agent": "Brimstone",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Brimstone Defense B Molly lineup",
+    "description": "Example Molly lineup for Brimstone on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 243,
+    "map": "Lotus",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Viper Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 244,
+    "map": "Lotus",
+    "agent": "Viper",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Viper Defense B Molly lineup",
+    "description": "Example Molly lineup for Viper on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.27,
+      "y": 0.78
+    }
+  },
+  {
+    "id": 245,
+    "map": "Lotus",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Omen Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.62,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 246,
+    "map": "Lotus",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Omen Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.6,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 247,
+    "map": "Lotus",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Astra Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.55,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 248,
+    "map": "Lotus",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Astra Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 249,
+    "map": "Lotus",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Harbor Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 250,
+    "map": "Lotus",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Harbor Defense B Wall lineup",
+    "description": "Example Wall lineup for Harbor on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 251,
+    "map": "Lotus",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Clove Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 252,
+    "map": "Lotus",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Clove Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.52
+    }
+  },
+  {
+    "id": 253,
+    "map": "Lotus",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Sova Attack A Recon lineup",
+    "description": "Example Recon lineup for Sova on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 254,
+    "map": "Lotus",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Sova Defense B Recon lineup",
+    "description": "Example Recon lineup for Sova on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.46
+    }
+  },
+  {
+    "id": 255,
+    "map": "Lotus",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Skye Attack A Dog lineup",
+    "description": "Example Dog lineup for Skye on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.52
+    }
+  },
+  {
+    "id": 256,
+    "map": "Lotus",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Skye Defense B Flash lineup",
+    "description": "Example Flash lineup for Skye on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 257,
+    "map": "Lotus",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Fade Attack A Recon lineup",
+    "description": "Example Recon lineup for Fade on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 258,
+    "map": "Lotus",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Fade Defense B Recon lineup",
+    "description": "Example Recon lineup for Fade on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 259,
+    "map": "Lotus",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus KAY/O Attack A Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 260,
+    "map": "Lotus",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 261,
+    "map": "Lotus",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Breach Attack A Flash lineup",
+    "description": "Example Flash lineup for Breach on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.24,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 262,
+    "map": "Lotus",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Breach Defense B Stun lineup",
+    "description": "Example Stun lineup for Breach on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 263,
+    "map": "Lotus",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Gekko Attack A Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.71
+    }
+  },
+  {
+    "id": 264,
+    "map": "Lotus",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Gekko Defense B Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 265,
+    "map": "Lotus",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Jett Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 266,
+    "map": "Lotus",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Jett Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.56,
+      "y": 0.33
+    }
+  },
+  {
+    "id": 267,
+    "map": "Lotus",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Raze Attack A BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 268,
+    "map": "Lotus",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Raze Defense B BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.55,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 269,
+    "map": "Lotus",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Phoenix Attack A Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.39
+    }
+  },
+  {
+    "id": 270,
+    "map": "Lotus",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Phoenix Defense B Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 271,
+    "map": "Lotus",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 272,
+    "map": "Lotus",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 273,
+    "map": "Lotus",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Neon Attack A Stun lineup",
+    "description": "Example Stun lineup for Neon on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.44,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 274,
+    "map": "Lotus",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Neon Defense B Wall lineup",
+    "description": "Example Wall lineup for Neon on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.22
+    }
+  },
+  {
+    "id": 275,
+    "map": "Lotus",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Yoru Attack A Flash lineup",
+    "description": "Example Flash lineup for Yoru on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.47,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 276,
+    "map": "Lotus",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Yoru Defense B Flash lineup",
+    "description": "Example Flash lineup for Yoru on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.66,
+      "y": 0.65
+    }
+  },
+  {
+    "id": 277,
+    "map": "Lotus",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.64
+    }
+  },
+  {
+    "id": 278,
+    "map": "Lotus",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Sage Defense B Wall lineup",
+    "description": "Example Wall lineup for Sage on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 279,
+    "map": "Lotus",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Killjoy Attack A Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.58
+    }
+  },
+  {
+    "id": 280,
+    "map": "Lotus",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 281,
+    "map": "Lotus",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Cypher Attack A Cam lineup",
+    "description": "Example Cam lineup for Cypher on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 282,
+    "map": "Lotus",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Cypher Defense B Cam lineup",
+    "description": "Example Cam lineup for Cypher on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 283,
+    "map": "Lotus",
+    "agent": "Chamber",
+    "ability": "Gun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Chamber Attack A Gun lineup",
+    "description": "Example Gun lineup for Chamber on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 284,
+    "map": "Lotus",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 285,
+    "map": "Lotus",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Deadlock Attack A Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.24,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 286,
+    "map": "Lotus",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Deadlock Defense B Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 287,
+    "map": "Lotus",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Attack",
+    "site": "A",
+    "title": "Lotus Iso Attack A Shield lineup",
+    "description": "Example Shield lineup for Iso on Lotus (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.8
+    }
+  },
+  {
+    "id": 288,
+    "map": "Lotus",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Lotus Iso Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Lotus (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.47,
+      "y": 0.74
+    }
+  },
+  {
+    "id": 289,
+    "map": "Sunset",
+    "agent": "Brimstone",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Brimstone Attack A Molly lineup",
+    "description": "Example Molly lineup for Brimstone on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 290,
+    "map": "Sunset",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Brimstone Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 291,
+    "map": "Sunset",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Viper Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.78
+    }
+  },
+  {
+    "id": 292,
+    "map": "Sunset",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Viper Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 293,
+    "map": "Sunset",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Omen Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.55,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 294,
+    "map": "Sunset",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Omen Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 295,
+    "map": "Sunset",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Astra Attack A Pull lineup",
+    "description": "Example Pull lineup for Astra on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.44,
+      "y": 0.33
+    }
+  },
+  {
+    "id": 296,
+    "map": "Sunset",
+    "agent": "Astra",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Astra Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Astra on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 297,
+    "map": "Sunset",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Harbor Attack A Wall lineup",
+    "description": "Example Wall lineup for Harbor on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 298,
+    "map": "Sunset",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Harbor Defense B Wall lineup",
+    "description": "Example Wall lineup for Harbor on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.55,
+      "y": 0.28
+    }
+  },
+  {
+    "id": 299,
+    "map": "Sunset",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Clove Attack A Molly lineup",
+    "description": "Example Molly lineup for Clove on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 300,
+    "map": "Sunset",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Clove Defense B Molly lineup",
+    "description": "Example Molly lineup for Clove on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.5,
+      "y": 0.74
+    }
+  },
+  {
+    "id": 301,
+    "map": "Sunset",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Sova Attack A Shock lineup",
+    "description": "Example Shock lineup for Sova on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.72,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 302,
+    "map": "Sunset",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Sova Defense B Shock lineup",
+    "description": "Example Shock lineup for Sova on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 303,
+    "map": "Sunset",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Skye Attack A Dog lineup",
+    "description": "Example Dog lineup for Skye on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 304,
+    "map": "Sunset",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Skye Defense B Flash lineup",
+    "description": "Example Flash lineup for Skye on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 305,
+    "map": "Sunset",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Fade Attack A Recon lineup",
+    "description": "Example Recon lineup for Fade on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 306,
+    "map": "Sunset",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Fade Defense B Recon lineup",
+    "description": "Example Recon lineup for Fade on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 307,
+    "map": "Sunset",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset KAY/O Attack A Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.71
+    }
+  },
+  {
+    "id": 308,
+    "map": "Sunset",
+    "agent": "KAY/O",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset KAY/O Defense B Flash lineup",
+    "description": "Example Flash lineup for KAY/O on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 309,
+    "map": "Sunset",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Breach Attack A Stun lineup",
+    "description": "Example Stun lineup for Breach on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 310,
+    "map": "Sunset",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Breach Defense B Flash lineup",
+    "description": "Example Flash lineup for Breach on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.7
+    }
+  },
+  {
+    "id": 311,
+    "map": "Sunset",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Gekko Attack A Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.71,
+      "y": 0.73
+    }
+  },
+  {
+    "id": 312,
+    "map": "Sunset",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.22,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 313,
+    "map": "Sunset",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Jett Attack A Dash lineup",
+    "description": "Example Dash lineup for Jett on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.2
+    }
+  },
+  {
+    "id": 314,
+    "map": "Sunset",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Jett Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 315,
+    "map": "Sunset",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Raze Attack A Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.62,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 316,
+    "map": "Sunset",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Raze Defense B Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 317,
+    "map": "Sunset",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Phoenix Attack A Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 318,
+    "map": "Sunset",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Phoenix Defense B Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.23
+    }
+  },
+  {
+    "id": 319,
+    "map": "Sunset",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 320,
+    "map": "Sunset",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 321,
+    "map": "Sunset",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Neon Attack A Stun lineup",
+    "description": "Example Stun lineup for Neon on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 322,
+    "map": "Sunset",
+    "agent": "Neon",
+    "ability": "Stun",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Neon Defense B Stun lineup",
+    "description": "Example Stun lineup for Neon on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 323,
+    "map": "Sunset",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Yoru Attack A Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 324,
+    "map": "Sunset",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Yoru Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.66,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 325,
+    "map": "Sunset",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.58
+    }
+  },
+  {
+    "id": 326,
+    "map": "Sunset",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Sage Defense B Wall lineup",
+    "description": "Example Wall lineup for Sage on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 327,
+    "map": "Sunset",
+    "agent": "Killjoy",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Killjoy Attack A Trap lineup",
+    "description": "Example Trap lineup for Killjoy on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.8,
+      "y": 0.3
+    }
+  },
+  {
+    "id": 328,
+    "map": "Sunset",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.43,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 329,
+    "map": "Sunset",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Cypher Attack A Cam lineup",
+    "description": "Example Cam lineup for Cypher on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 330,
+    "map": "Sunset",
+    "agent": "Cypher",
+    "ability": "Cam",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Cypher Defense B Cam lineup",
+    "description": "Example Cam lineup for Cypher on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 331,
+    "map": "Sunset",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Chamber Attack A Trap lineup",
+    "description": "Example Trap lineup for Chamber on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.5,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 332,
+    "map": "Sunset",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.34,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 333,
+    "map": "Sunset",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Deadlock Attack A Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.44
+    }
+  },
+  {
+    "id": 334,
+    "map": "Sunset",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Deadlock Defense B Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.71,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 335,
+    "map": "Sunset",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Sunset Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Sunset (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.24
+    }
+  },
+  {
+    "id": 336,
+    "map": "Sunset",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Sunset Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Sunset (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.41,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 337,
+    "map": "Pearl",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Brimstone Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 338,
+    "map": "Pearl",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Brimstone Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.3
+    }
+  },
+  {
+    "id": 339,
+    "map": "Pearl",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Viper Attack A Wall lineup",
+    "description": "Example Wall lineup for Viper on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.64,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 340,
+    "map": "Pearl",
+    "agent": "Viper",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Viper Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Viper on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 341,
+    "map": "Pearl",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Omen Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 342,
+    "map": "Pearl",
+    "agent": "Omen",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Omen Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Omen on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 343,
+    "map": "Pearl",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Astra Attack A Pull lineup",
+    "description": "Example Pull lineup for Astra on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 344,
+    "map": "Pearl",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Astra Defense B Pull lineup",
+    "description": "Example Pull lineup for Astra on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.75
+    }
+  },
+  {
+    "id": 345,
+    "map": "Pearl",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Harbor Attack A Wall lineup",
+    "description": "Example Wall lineup for Harbor on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 346,
+    "map": "Pearl",
+    "agent": "Harbor",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Harbor Defense B Wall lineup",
+    "description": "Example Wall lineup for Harbor on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.21,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 347,
+    "map": "Pearl",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Clove Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.52
+    }
+  },
+  {
+    "id": 348,
+    "map": "Pearl",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Clove Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.28,
+      "y": 0.44
+    }
+  },
+  {
+    "id": 349,
+    "map": "Pearl",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Sova Attack A Shock lineup",
+    "description": "Example Shock lineup for Sova on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 350,
+    "map": "Pearl",
+    "agent": "Sova",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Sova Defense B Recon lineup",
+    "description": "Example Recon lineup for Sova on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 351,
+    "map": "Pearl",
+    "agent": "Skye",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Skye Attack A Flash lineup",
+    "description": "Example Flash lineup for Skye on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.72,
+      "y": 0.52
+    }
+  },
+  {
+    "id": 352,
+    "map": "Pearl",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Skye Defense B Dog lineup",
+    "description": "Example Dog lineup for Skye on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.79
+    }
+  },
+  {
+    "id": 353,
+    "map": "Pearl",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Fade Attack A Seize lineup",
+    "description": "Example Seize lineup for Fade on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 354,
+    "map": "Pearl",
+    "agent": "Fade",
+    "ability": "Recon",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Fade Defense B Recon lineup",
+    "description": "Example Recon lineup for Fade on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.42,
+      "y": 0.39
+    }
+  },
+  {
+    "id": 355,
+    "map": "Pearl",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl KAY/O Attack A Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 356,
+    "map": "Pearl",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.49,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 357,
+    "map": "Pearl",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Breach Attack A Flash lineup",
+    "description": "Example Flash lineup for Breach on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.23
+    }
+  },
+  {
+    "id": 358,
+    "map": "Pearl",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Breach Defense B Flash lineup",
+    "description": "Example Flash lineup for Breach on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.61,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 359,
+    "map": "Pearl",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Gekko Attack A Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.44
+    }
+  },
+  {
+    "id": 360,
+    "map": "Pearl",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.25
+    }
+  },
+  {
+    "id": 361,
+    "map": "Pearl",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Jett Attack A Dash lineup",
+    "description": "Example Dash lineup for Jett on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.29,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 362,
+    "map": "Pearl",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Jett Defense B Dash lineup",
+    "description": "Example Dash lineup for Jett on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.35,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 363,
+    "map": "Pearl",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Raze Attack A Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 364,
+    "map": "Pearl",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Raze Defense B Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.59,
+      "y": 0.32
+    }
+  },
+  {
+    "id": 365,
+    "map": "Pearl",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Phoenix Attack A Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.43
+    }
+  },
+  {
+    "id": 366,
+    "map": "Pearl",
+    "agent": "Phoenix",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Phoenix Defense B Flash lineup",
+    "description": "Example Flash lineup for Phoenix on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.56
+    }
+  },
+  {
+    "id": 367,
+    "map": "Pearl",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.78
+    }
+  },
+  {
+    "id": 368,
+    "map": "Pearl",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.48
+    }
+  },
+  {
+    "id": 369,
+    "map": "Pearl",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Neon Attack A Wall lineup",
+    "description": "Example Wall lineup for Neon on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.77
+    }
+  },
+  {
+    "id": 370,
+    "map": "Pearl",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Neon Defense B Wall lineup",
+    "description": "Example Wall lineup for Neon on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.23,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 371,
+    "map": "Pearl",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Yoru Attack A Flash lineup",
+    "description": "Example Flash lineup for Yoru on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 372,
+    "map": "Pearl",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Yoru Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.69
+    }
+  },
+  {
+    "id": 373,
+    "map": "Pearl",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 374,
+    "map": "Pearl",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Sage Defense B Wall lineup",
+    "description": "Example Wall lineup for Sage on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.5,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 375,
+    "map": "Pearl",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Killjoy Attack A Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.3,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 376,
+    "map": "Pearl",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.4,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 377,
+    "map": "Pearl",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Cypher Attack A Trap lineup",
+    "description": "Example Trap lineup for Cypher on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 378,
+    "map": "Pearl",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Cypher Defense B Trap lineup",
+    "description": "Example Trap lineup for Cypher on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.55
+    }
+  },
+  {
+    "id": 379,
+    "map": "Pearl",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Chamber Attack A Trap lineup",
+    "description": "Example Trap lineup for Chamber on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.26,
+      "y": 0.55
+    }
+  },
+  {
+    "id": 380,
+    "map": "Pearl",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.56,
+      "y": 0.37
+    }
+  },
+  {
+    "id": 381,
+    "map": "Pearl",
+    "agent": "Deadlock",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Deadlock Attack A Wall lineup",
+    "description": "Example Wall lineup for Deadlock on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.31,
+      "y": 0.66
+    }
+  },
+  {
+    "id": 382,
+    "map": "Pearl",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Deadlock Defense B Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 383,
+    "map": "Pearl",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Pearl Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Pearl (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.8,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 384,
+    "map": "Pearl",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Pearl Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Pearl (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.36,
+      "y": 0.54
+    }
+  },
+  {
+    "id": 385,
+    "map": "Fracture",
+    "agent": "Brimstone",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Brimstone Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Brimstone on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.52,
+      "y": 0.48
+    }
+  },
+  {
+    "id": 386,
+    "map": "Fracture",
+    "agent": "Brimstone",
+    "ability": "Ultimate",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Brimstone Defense B Ultimate lineup",
+    "description": "Example Ultimate lineup for Brimstone on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.39,
+      "y": 0.45
+    }
+  },
+  {
+    "id": 387,
+    "map": "Fracture",
+    "agent": "Viper",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Viper Attack A Wall lineup",
+    "description": "Example Wall lineup for Viper on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.46
+    }
+  },
+  {
+    "id": 388,
+    "map": "Fracture",
+    "agent": "Viper",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Viper Defense B Molly lineup",
+    "description": "Example Molly lineup for Viper on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.56,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 389,
+    "map": "Fracture",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Omen Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.57,
+      "y": 0.42
+    }
+  },
+  {
+    "id": 390,
+    "map": "Fracture",
+    "agent": "Omen",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Omen Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Omen on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.59
+    }
+  },
+  {
+    "id": 391,
+    "map": "Fracture",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Astra Attack A Pull lineup",
+    "description": "Example Pull lineup for Astra on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.73,
+      "y": 0.48
+    }
+  },
+  {
+    "id": 392,
+    "map": "Fracture",
+    "agent": "Astra",
+    "ability": "Pull",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Astra Defense B Pull lineup",
+    "description": "Example Pull lineup for Astra on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.63
+    }
+  },
+  {
+    "id": 393,
+    "map": "Fracture",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Harbor Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.55,
+      "y": 0.56
+    }
+  },
+  {
+    "id": 394,
+    "map": "Fracture",
+    "agent": "Harbor",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Harbor Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Harbor on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.22
+    }
+  },
+  {
+    "id": 395,
+    "map": "Fracture",
+    "agent": "Clove",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Clove Attack A Molly lineup",
+    "description": "Example Molly lineup for Clove on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.44,
+      "y": 0.64
+    }
+  },
+  {
+    "id": 396,
+    "map": "Fracture",
+    "agent": "Clove",
+    "ability": "Smoke",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Clove Defense B Smoke lineup",
+    "description": "Example Smoke lineup for Clove on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.22
+    }
+  },
+  {
+    "id": 397,
+    "map": "Fracture",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Sova Attack A Shock lineup",
+    "description": "Example Shock lineup for Sova on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.45,
+      "y": 0.61
+    }
+  },
+  {
+    "id": 398,
+    "map": "Fracture",
+    "agent": "Sova",
+    "ability": "Shock",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Sova Defense B Shock lineup",
+    "description": "Example Shock lineup for Sova on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.41
+    }
+  },
+  {
+    "id": 399,
+    "map": "Fracture",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Skye Attack A Dog lineup",
+    "description": "Example Dog lineup for Skye on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.72
+    }
+  },
+  {
+    "id": 400,
+    "map": "Fracture",
+    "agent": "Skye",
+    "ability": "Dog",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Skye Defense B Dog lineup",
+    "description": "Example Dog lineup for Skye on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 401,
+    "map": "Fracture",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Fade Attack A Seize lineup",
+    "description": "Example Seize lineup for Fade on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.62,
+      "y": 0.49
+    }
+  },
+  {
+    "id": 402,
+    "map": "Fracture",
+    "agent": "Fade",
+    "ability": "Seize",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Fade Defense B Seize lineup",
+    "description": "Example Seize lineup for Fade on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.69,
+      "y": 0.36
+    }
+  },
+  {
+    "id": 403,
+    "map": "Fracture",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture KAY/O Attack A Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.8,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 404,
+    "map": "Fracture",
+    "agent": "KAY/O",
+    "ability": "Knife",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture KAY/O Defense B Knife lineup",
+    "description": "Example Knife lineup for KAY/O on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 405,
+    "map": "Fracture",
+    "agent": "Breach",
+    "ability": "Stun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Breach Attack A Stun lineup",
+    "description": "Example Stun lineup for Breach on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.46,
+      "y": 0.57
+    }
+  },
+  {
+    "id": 406,
+    "map": "Fracture",
+    "agent": "Breach",
+    "ability": "Flash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Breach Defense B Flash lineup",
+    "description": "Example Flash lineup for Breach on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.32,
+      "y": 0.53
+    }
+  },
+  {
+    "id": 407,
+    "map": "Fracture",
+    "agent": "Gekko",
+    "ability": "Wingman",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Gekko Attack A Wingman lineup",
+    "description": "Example Wingman lineup for Gekko on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.74,
+      "y": 0.3
+    }
+  },
+  {
+    "id": 408,
+    "map": "Fracture",
+    "agent": "Gekko",
+    "ability": "Mosh",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Gekko Defense B Mosh lineup",
+    "description": "Example Mosh lineup for Gekko on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.51,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 409,
+    "map": "Fracture",
+    "agent": "Jett",
+    "ability": "Smoke",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Jett Attack A Smoke lineup",
+    "description": "Example Smoke lineup for Jett on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.54,
+      "y": 0.2
+    }
+  },
+  {
+    "id": 410,
+    "map": "Fracture",
+    "agent": "Jett",
+    "ability": "Dash",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Jett Defense B Dash lineup",
+    "description": "Example Dash lineup for Jett on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 411,
+    "map": "Fracture",
+    "agent": "Raze",
+    "ability": "Grenade",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Raze Attack A Grenade lineup",
+    "description": "Example Grenade lineup for Raze on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.38
+    }
+  },
+  {
+    "id": 412,
+    "map": "Fracture",
+    "agent": "Raze",
+    "ability": "BoomBot",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Raze Defense B BoomBot lineup",
+    "description": "Example BoomBot lineup for Raze on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.76,
+      "y": 0.67
+    }
+  },
+  {
+    "id": 413,
+    "map": "Fracture",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Phoenix Attack A Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.38,
+      "y": 0.47
+    }
+  },
+  {
+    "id": 414,
+    "map": "Fracture",
+    "agent": "Phoenix",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Phoenix Defense B Molly lineup",
+    "description": "Example Molly lineup for Phoenix on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.63,
+      "y": 0.51
+    }
+  },
+  {
+    "id": 415,
+    "map": "Fracture",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Reyna Attack A Leer lineup",
+    "description": "Example Leer lineup for Reyna on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.58,
+      "y": 0.3
+    }
+  },
+  {
+    "id": 416,
+    "map": "Fracture",
+    "agent": "Reyna",
+    "ability": "Leer",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Reyna Defense B Leer lineup",
+    "description": "Example Leer lineup for Reyna on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.66,
+      "y": 0.31
+    }
+  },
+  {
+    "id": 417,
+    "map": "Fracture",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Neon Attack A Wall lineup",
+    "description": "Example Wall lineup for Neon on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.66,
+      "y": 0.7
+    }
+  },
+  {
+    "id": 418,
+    "map": "Fracture",
+    "agent": "Neon",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Neon Defense B Wall lineup",
+    "description": "Example Wall lineup for Neon on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.61,
+      "y": 0.56
+    }
+  },
+  {
+    "id": 419,
+    "map": "Fracture",
+    "agent": "Yoru",
+    "ability": "Flash",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Yoru Attack A Flash lineup",
+    "description": "Example Flash lineup for Yoru on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.53,
+      "y": 0.62
+    }
+  },
+  {
+    "id": 420,
+    "map": "Fracture",
+    "agent": "Yoru",
+    "ability": "Teleport",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Yoru Defense B Teleport lineup",
+    "description": "Example Teleport lineup for Yoru on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.78
+    }
+  },
+  {
+    "id": 421,
+    "map": "Fracture",
+    "agent": "Sage",
+    "ability": "Slow",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Sage Attack A Slow lineup",
+    "description": "Example Slow lineup for Sage on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.24,
+      "y": 0.29
+    }
+  },
+  {
+    "id": 422,
+    "map": "Fracture",
+    "agent": "Sage",
+    "ability": "Wall",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Sage Defense B Wall lineup",
+    "description": "Example Wall lineup for Sage on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.37,
+      "y": 0.23
+    }
+  },
+  {
+    "id": 423,
+    "map": "Fracture",
+    "agent": "Killjoy",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Killjoy Attack A Trap lineup",
+    "description": "Example Trap lineup for Killjoy on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.36,
+      "y": 0.4
+    }
+  },
+  {
+    "id": 424,
+    "map": "Fracture",
+    "agent": "Killjoy",
+    "ability": "Molly",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Killjoy Defense B Molly lineup",
+    "description": "Example Molly lineup for Killjoy on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.78,
+      "y": 0.39
+    }
+  },
+  {
+    "id": 425,
+    "map": "Fracture",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Cypher Attack A Trap lineup",
+    "description": "Example Trap lineup for Cypher on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.75,
+      "y": 0.21
+    }
+  },
+  {
+    "id": 426,
+    "map": "Fracture",
+    "agent": "Cypher",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Cypher Defense B Trap lineup",
+    "description": "Example Trap lineup for Cypher on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.48,
+      "y": 0.34
+    }
+  },
+  {
+    "id": 427,
+    "map": "Fracture",
+    "agent": "Chamber",
+    "ability": "Gun",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Chamber Attack A Gun lineup",
+    "description": "Example Gun lineup for Chamber on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.79,
+      "y": 0.5
+    }
+  },
+  {
+    "id": 428,
+    "map": "Fracture",
+    "agent": "Chamber",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Chamber Defense B Trap lineup",
+    "description": "Example Trap lineup for Chamber on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.67,
+      "y": 0.6
+    }
+  },
+  {
+    "id": 429,
+    "map": "Fracture",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Deadlock Attack A Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.33,
+      "y": 0.74
+    }
+  },
+  {
+    "id": 430,
+    "map": "Fracture",
+    "agent": "Deadlock",
+    "ability": "Trap",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Deadlock Defense B Trap lineup",
+    "description": "Example Trap lineup for Deadlock on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.77,
+      "y": 0.26
+    }
+  },
+  {
+    "id": 431,
+    "map": "Fracture",
+    "agent": "Iso",
+    "ability": "Ultimate",
+    "side": "Attack",
+    "site": "A",
+    "title": "Fracture Iso Attack A Ultimate lineup",
+    "description": "Example Ultimate lineup for Iso on Fracture (Attack A). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.68,
+      "y": 0.66
+    }
+  },
+  {
+    "id": 432,
+    "map": "Fracture",
+    "agent": "Iso",
+    "ability": "Shield",
+    "side": "Defense",
+    "site": "B",
+    "title": "Fracture Iso Defense B Shield lineup",
+    "description": "Example Shield lineup for Iso on Fracture (Defense B). Coordinates are synthetic; adjust based on your own strategy.",
+    "coordinates": {
+      "x": 0.65,
+      "y": 0.39
+    }
+  }
+]
